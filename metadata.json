@@ -1,0 +1,6 @@
+{
+  "name": "Tabletop Siege: Passthrough Kingdoms",
+  "description": "WebXR room-scale passthrough miniature kingdom siege RPG with physics trebuchets, Archimedes death-ray pulleys, repairable castles, and hilarious Gemini-voiced NPCs.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
